@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>CSS Box Model Demo - Web Design Portfolio</title>
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+  <div class="container">
+
+    <!-- Header -->
+    <header class="header">
+      <h1>CSS Box Model Mastery</h1>
+      <p>Understanding Margin, Border, Padding & Content</p>
+    </header>
+
+    <!-- Navigation -->
+    <nav class="navigation" aria-label="Main Navigation">
+      <ul class="nav-list">
+        <li class="nav-item"><a href="#home">Home</a></li>
+        <li class="nav-item"><a href="#about">About</a></li>
+        <li class="nav-item"><a href="#services">Services</a></li>
+        <li class="nav-item"><a href="#portfolio">Portfolio</a></li>
+        <li class="nav-item"><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <!-- Main Content -->
+    <main>
+
+      <!-- Intro Section -->
+      <section id="home" class="content-section">
+        <h2>Welcome to My Web Design Portfolio</h2>
+        <p>This page demonstrates the fundamental concepts of CSS styling and the Box Model. Every element you see has been carefully styled using margin, padding, border, and content properties to create visual hierarchy and proper spacing.</p>
+        <p>The Box Model is the foundation of CSS layout—understanding how content, padding, border, and margin work together is essential for creating professional web designs.</p>
+        <div class="button-group">
+          <a href="#" class="button">Explore My Work</a>
+          <a href="#" class="button">Get In Touch</a>
+          <a href="#" class="button">Download Resume</a>
+        </div>
+      </section>
+
+      <!-- Box Model Visual -->
+      <section class="content-section">
+        <h2>CSS Box Model in Action</h2>
+        <p>Below you can see how the Box Model creates structure and spacing in web design:</p>
+        <div class="box-model-visual">
+          <h3>Content Area</h3>
+          <p>The text you're reading is the content. Around it is padding (internal spacing), then border (the dashed line), then margin (external spacing that pushes other elements away).</p>
+        </div>
+        <p>Every HTML element is essentially a rectangular box, and CSS allows us to control every aspect of how that box appears and behaves on the page.</p>
+      </section>
+
+      <!-- Card Layout -->
+      <section class="content-section" id="services">
+        <h2>Box Model Card Layout</h2>
+        <p>These cards demonstrate how margin, padding, and borders work together to create clean, organized layouts:</p>
+        <div class="card-container">
+          <div class="feature-card">
+            <h4>🎨 Visual Design</h4>
+            <p>Creating appealing layouts using the Box Model to control spacing, borders, and visual hierarchy.</p>
+          </div>
+          <div class="feature-card">
+            <h4>📐 Precise Layouts</h4>
+            <p>Using margin and padding properties to achieve pixel-perfect positioning with clear boundaries.</p>
+          </div>
+          <div class="feature-card">
+            <h4>📱 Responsive Design</h4>
+            <p>Box Model properties adapt to different screen sizes while maintaining readability and balance.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Box Model Properties -->
+      <section class="content-section">
+        <h2>Box Model Properties Explained</h2>
+        <div class="box-demo-container">
+          <div class="box-demo-card">
+            <h3>Margin</h3>
+            <p>External spacing that pushes other elements away. Creates space OUTSIDE the border.</p>
+          </div>
+          <div class="box-demo-card">
+            <h3>Border</h3>
+            <p>The line around the element. Borders add to the total width and height of elements.</p>
+          </div>
+          <div class="box-demo-card">
+            <h3>Padding</h3>
+            <p>Internal spacing between the border and content. Creates breathing room for readability.</p>
+          </div>
+          <div class="box-demo-card">
+            <h3>Content</h3>
+            <p>The actual text, images, or other elements inside the box.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- About Section -->
+      <section id="about" class="content-section highlight-box">
+        <h2>About This Project</h2>
+        <ul>
+          <li><strong>✓ External CSS Stylesheet:</strong> All styles are contained in a separate file.</li>
+          <li><strong>✓ Box Model Mastery:</strong> Deliberate use of margin, padding, and border.</li>
+          <li><strong>✓ Clean Selectors:</strong> Organized CSS with clear class names.</li>
+          <li><strong>✓ Visual Hierarchy:</strong> Typography and spacing for structured content.</li>
+        </ul>
+        <p>This webpage showcases how the Box Model affects layout, spacing, and appeal. The result is a clean, professional webpage that demonstrates core CSS principles.</p>
+      </section>
+
+    </main>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>&copy; 2025 CSS Box Model Demo Project</p>
+    <p>Demonstrating margin, border, padding, and content properties</p>
+  </footer>
+</body>
+</html>

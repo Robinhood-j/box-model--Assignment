@@ -1,0 +1,24 @@
+/* Button Group Centering */
+.button-group {
+  text-align: center;
+  margin: 25px 0;
+}
+
+/* Highlight Box (replaces inline styles in About section) */
+.highlight-box {
+  background-color: #ecf0f1;
+  padding: 20px;
+  margin: 20px 0;
+  border-left: 5px solid #3498db;
+  border-radius: 5px;
+}
+
+.highlight-box ul {
+  list-style: none;
+  margin-bottom: 15px;
+}
+
+.highlight-box li {
+  margin: 10px 0;
+  padding-left: 5px;
+}
